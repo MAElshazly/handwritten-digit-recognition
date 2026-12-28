@@ -2,6 +2,8 @@
 
 Professional Training in AI 1 final project. A PyTorch model recognizes individual handwritten digits, from 0 to 9. The Streamlit app can read a spaced row of digits from left to right.
 
+[Open the hosted Streamlit demo](https://handwritten-digit-recognition1.streamlit.app/). Streamlit sign-in is required.
+
 ## 1. Choose and explore the dataset
 
 The UCI *Optical Recognition of Handwritten Digits* dataset contains **5,620** labeled samples. Each sample has **64 input features**, arranged in an 8 × 8 grayscale image. Each feature is an integer from 0 to 16 that counts active pixels in a 4 × 4 block of the original 32 × 32 bitmap. The target is **one digit from 0 to 9**. [UCI dataset and citation](https://doi.org/10.24432/C50P49)
@@ -86,7 +88,7 @@ Training with `--output results_reproduction` keeps the delivered run in `result
 
 Open **Handwritten Digit Recognition**, the presentation attached to this project. Show the 8 × 8 samples, explain why the test writers are held out, and trace one input through the CNN. Use the learning curves to explain checkpoint selection. Show the test matrix and point out the 8-to-9 errors.
 
-1. In the [app](http://127.0.0.1:8501), upload [427](demo_multiple_digits.png). Point out the three extracted grids and the left-to-right prediction.
+1. In the [hosted app](https://handwritten-digit-recognition1.streamlit.app/), upload [427](demo_multiple_digits.png). Point out the three extracted grids and the left-to-right prediction.
 2. Upload the tightly spaced [81467025](demo_digits_81467025_tight.png). For position eight, explain that the CNN had close scores and three of the five closest training images voted for **5**.
 3. Distinguish the live sequence examples from the reported **98.61% accuracy** on individual digits in the UCI test set.
 
