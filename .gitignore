@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.tmp
+.env
+.streamlit/secrets.toml
+results_reproduction/
